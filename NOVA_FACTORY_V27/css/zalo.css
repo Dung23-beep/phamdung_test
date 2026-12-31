@@ -1,0 +1,114 @@
+#z27 {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #143744;
+}
+#z27-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 16px 0;
+}
+#z27 input {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  accent-color: #1165d9;
+  margin-right: 8px;
+}
+#z27 pre {
+  font: inherit;
+  line-height: 1.55;
+  padding: 16px;
+  background: #edf6f7;
+  white-space: pre-wrap;
+  border-radius: 12px;
+}
+#z27 p {
+  margin: 14px 0;
+}
+#z27 p a {
+  color: #095ec7;
+  text-decoration: underline;
+}
+.topbar-actions .z27-open,
+#z27-send {
+  background: #0961d8;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+#z27-send {
+  width: 100%;
+  text-decoration: none;
+}
+#z27-send:not([href]) {
+  opacity: 0.45;
+  pointer-events: none;
+}
+@media (max-width: 1150px) {
+  .topbar-actions .global-search span,
+  .topbar-actions .global-search kbd {
+    display: none;
+  }
+  .topbar-actions .global-search {
+    width: auto;
+    min-width: 0;
+  }
+}
+@media (max-width: 740px) {
+  .z27-open span {
+    display: none;
+  }
+  .z27-open:after {
+    content: "Zalo";
+  }
+  #z27-options {
+    grid-template-columns: 1fr;
+  }
+}
+#z27 .zrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+#z27 #z27-token {
+  width: 200px;
+  min-width: 130px;
+  flex: 1;
+  height: 40px;
+  border: 1px solid #b6ccd1;
+  border-radius: 9px;
+  padding: 8px;
+}
+#z27 code {
+  font-weight: bold;
+  color: #085cc3;
+}
+#z27-pair,
+#z27-direct {
+  width: 100%;
+  background: #0961d8;
+  color: white;
+}
+#z27-status:not(:empty) {
+  background: #e5f3ff;
+  color: #064c8b;
+  padding: 10px;
+  border-radius: 9px;
+}
+#z27-panel {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #d4e3e9;
+  margin-bottom: 13px;
+}
+#z27-send {
+  background: #ecf3fa;
+  color: #14508a;
+}
+#z27 #z27-direct[hidden] {
+  display: none;
+}
